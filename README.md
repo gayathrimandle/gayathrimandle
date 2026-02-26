@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Gayathri 👋
 
-<!--
-**gayathrimandle/gayathrimandle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am building my career in Data Analytics with a strong foundation in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SQL (MySQL)
+- Python (Pandas)
+- Excel
+- Power BI
+- Finance & Accounting Background
+
+---
+
+## 📊 Projects
+
+🔹 **E-Commerce Sales Analysis (MySQL)**  
+- Designed relational database schema  
+- Performed revenue trend analysis  
+- Conducted Customer Lifetime Value (CLV) analysis  
+- Implemented window functions for ranking & cumulative revenue  
+- Performed Pareto analysis & customer segmentation  
+
+(More projects coming soon...)
+
+---
+
+## 🎯 Current Focus
+
+- Strengthening SQL & advanced queries  
+- Learning Python & Pandas for data analysis  
+- Building real-world portfolio projects  
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: gayathrimandle
